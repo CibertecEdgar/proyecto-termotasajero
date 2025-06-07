@@ -363,3 +363,4 @@ MigrationBackup/
 FodyWeavers.xsd
 /proyecto-termotasajero/Views/ParametrosOperacionGeneracionVapor/Index.cshtml
 /proyecto-termotasajero/Views/ParametrosOperacionGeneracionVapor/Registrar.cshtml
+config.bat
